@@ -35,7 +35,7 @@ Write-Host "Repo: $repoRoot" -ForegroundColor Cyan
 $pubspecPath = Join-Path $repoRoot 'pubspec.yaml'
 if (-not $NoVersionBump -and (Test-Path $pubspecPath)) {
     $content = [System.IO.File]::ReadAllText($pubspecPath)
-    $pattern = '(?m)^version:\s*(\d+\.\d+\.\d+)\+(\d+)\s*$'
+    $pattern = '(?m)^version:[ \t]*(\d+\.\d+\.\d+)\+(\d+)[ \t]*$'
     $match = [regex]::Match($content, $pattern)
 
     if ($match.Success) {
