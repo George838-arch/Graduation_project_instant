@@ -1,0 +1,14 @@
+# Flutter / Gradle local state
+# Gradle wrapper (gradlew, gradlew.bat, gradle/wrapper/*.jar) stays in git
+# so a fresh clone builds without running `flutter create .` again.
+/.gradle
+/captures/
+/local.properties
+GeneratedPluginRegistrant.java
+.cxx/
+
+# Remember to never publicly share your keystore.
+# See https://flutter.dev/to/reference-keystore
+key.properties
+**/*.keystore
+**/*.jks
