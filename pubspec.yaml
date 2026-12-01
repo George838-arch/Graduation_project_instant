@@ -1,8 +1,7 @@
 name: crocky
 description: "Crocky - clothing and general store. UI and folder architecture only."
 publish_to: 'none'
-version: 1.0.0+1
-
+version: 1.0.0+2
 environment:
   sdk: ^3.12.2
 
